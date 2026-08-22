@@ -1,4 +1,4 @@
-## 🇮🇹 VERSIONE ITALIANA
+# 🇮🇹 VERSIONE ITALIANA
 
 **Ultimo aggiornamento / Last updated:** 22/08/2026
 
@@ -9,12 +9,13 @@ Il bot **Perix** ("il Bot", "noi") rispetta la tua privacy. Questa informativa s
 Il Bot raccoglie e memorizza esclusivamente i dati necessari al suo funzionamento:
 
 - **ID utente Discord**: per associare i ticket aperti agli utenti e impedire l'apertura di più ticket contemporaneamente.
-- **ID canale e ID server (guild)**: per ricordare sticky messages, messaggi programmati, configurazioni ticket e lingua impostata.
+- **ID canale e ID server (guild)**: per ricordare sticky messages, messaggi programmati, configurazioni ticket, lingua impostata e canali di destinazione degli embed.
 - **Contenuti configurati dagli amministratori**: testo degli sticky messages, testo dei messaggi programmati, messaggio di benvenuto dei ticket.
 - **Contatore ticket**: numero progressivo dei ticket creati.
 
 Il Bot **NON** raccoglie:
 - Il contenuto dei messaggi normali degli utenti (li legge solo temporaneamente per gestire gli sticky messages, senza memorizzarli).
+- Il contenuto degli embed creati con il comando `/embed` (il testo viene inviato direttamente al canale scelto e non viene salvato da nessuna parte).
 - Dati personali come nome, email, indirizzo, numero di telefono.
 - Password o credenziali di alcun tipo.
 
@@ -24,12 +25,13 @@ I dati sono trattati al solo fine di fornire i servizi del Bot:
 - Invio di messaggi programmati ricorrenti.
 - Creazione e gestione dei ticket di supporto.
 - Impostazione della lingua del Bot per server.
+- Creazione di messaggi embed personalizzati tramite il comando `/embed`.
 
 ### 4. Base giuridica
 Il trattamento si basa sul **consenso** dell'utente, manifestato utilizzando il Bot e le sue funzionalità, e sul **legittimo interesse** del gestore del server a fornire servizi di moderazione e supporto.
 
 ### 5. Conservazione dei dati
-I dati sono conservati in file locali sul server dove il Bot è in esecuzione, per il tempo necessario al funzionamento dei servizi. Quando uno sticky message, un messaggio programmato o un ticket viene rimosso, i dati correlati vengono eliminati.
+I dati sono conservati in file locali sul server dove il Bot è in esecuzione, per il tempo necessario al funzionamento dei servizi. Quando uno sticky message, un messaggio programmato o un ticket viene rimosso, i dati correlati vengono eliminati. Gli embed creati con `/embed` non vengono conservati.
 
 ### 6. Condivisione dei dati
 I dati **non vengono venduti, ceduti o condivisi** con terze parti. I dati sono visibili solo agli amministratori del server su cui il Bot opera e al gestore del Bot.
@@ -49,7 +51,7 @@ Per qualsiasi domanda su questa informativa, contatta l'amministratore del serve
 
 ---
 
-## 🇬🇧 ENGLISH VERSION
+# 🇬🇧 ENGLISH VERSION
 
 **Last updated:** 22/08/2026
 
@@ -60,12 +62,13 @@ The **Perix** bot ("the Bot", "we") respects your privacy. This policy explains 
 The Bot collects and stores only the data necessary for its operation:
 
 - **Discord user IDs**: to associate open tickets with users and prevent multiple simultaneous tickets.
-- **Channel IDs and server (guild) IDs**: to remember sticky messages, scheduled messages, ticket configurations, and the selected language.
+- **Channel IDs and server (guild) IDs**: to remember sticky messages, scheduled messages, ticket configurations, the selected language, and embed destination channels.
 - **Content configured by administrators**: sticky message text, scheduled message text, ticket welcome messages.
 - **Ticket counter**: the progressive number of created tickets.
 
 The Bot does **NOT** collect:
 - The content of users' normal messages (it only reads them temporarily to manage sticky messages, without storing them).
+- The content of embeds created with the `/embed` command (the text is sent directly to the chosen channel and is not stored anywhere).
 - Personal data such as name, email, address, phone number.
 - Passwords or credentials of any kind.
 
@@ -75,12 +78,13 @@ Data is processed solely to provide the Bot's services:
 - Sending recurring scheduled messages.
 - Creating and managing support tickets.
 - Setting the Bot's language per server.
+- Creating custom embed messages via the `/embed` command.
 
 ### 4. Legal basis
 Processing is based on your **consent**, given by using the Bot and its features, and on the **legitimate interest** of the server owner in providing moderation and support services.
 
 ### 5. Data retention
-Data is stored in local files on the server where the Bot runs, for as long as necessary for the services to function. When a sticky message, scheduled message, or ticket is removed, the related data is deleted.
+Data is stored in local files on the server where the Bot runs, for as long as necessary for the services to function. When a sticky message, scheduled message, or ticket is removed, the related data is deleted. Embeds created with `/embed` are not retained.
 
 ### 6. Data sharing
 Data is **never sold, transferred, or shared** with third parties. Data is visible only to administrators of the server where the Bot operates and to the Bot's owner.
