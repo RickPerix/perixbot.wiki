@@ -1,7 +1,3 @@
-# 🤖 Perix — Home / Benvenuto
-
----
-
 ## 🇮🇹 VERSIONE ITALIANA
 
 **Perix** è un bot Discord tutto-in-uno che porta ordine e supporto nel tuo server, con tre strumenti essenziali in un unico bot semplice e leggero.
