@@ -1,6 +1,6 @@
 # 🇮🇹 VERSIONE ITALIANA
 
-**Perix** è un bot Discord tutto-in-uno che porta ordine e supporto nel tuo server, con quattro strumenti essenziali in un unico bot semplice e leggero.
+**Perix** è un bot Discord tutto in uno che porta ordine e supporto nel tuo server, con quattro strumenti essenziali in un unico bot semplice e leggero.
 
 ### Cosa può fare Perix?
 
@@ -30,13 +30,13 @@
 - [Informativa sulla Privacy](PRIVACY.md)
 - [Termini di Servizio](TERMS.md)
 
-> **Perix — il tuo server, sempre in ordine.**
+> **Perix - il tuo server, sempre in ordine.**
 
 ---
 
 ## 🇬🇧 ENGLISH VERSION
 
-**Perix** is an all-in-one Discord bot that brings order and support to your server, with four essential tools in one simple and lightweight bot.
+**Perix** is an all in one Discord bot that brings order and support to your server, with four essential tools in one simple and lightweight bot.
 
 ### What can Perix do?
 
@@ -66,4 +66,4 @@
 - [Privacy Policy](PRIVACY.md)
 - [Terms of Service](TERMS.md)
 
-> **Perix — your server, always in order.**
+> **Perix - your server, always in order.**
